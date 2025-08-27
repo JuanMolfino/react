@@ -1,0 +1,28 @@
+*{
+  border: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: grey;
+}
+.header{
+  display:grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  grid-template-areas: 
+  "logo nav cart"
+  ;
+}
+.logo{
+  grid-area: logo;
+  
+}
+.cart{
+  grid-area: cart;
+}
+.navbar{
+  grid-area: nav;
+  color: white;
+  display: inline;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
